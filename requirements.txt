@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+opencv-python==4.11.0.86
+Pillow
+torch
+torchvision
+scikit-learn
+matplotlib

@@ -1,0 +1,11 @@
+{
+  "embedding_dim": 128,
+  "image_size": [
+    62,
+    47
+  ],
+  "distance_threshold": 0.7100000000000004,
+  "margin": 0.3,
+  "normalization": "grayscale tensor normalized with mean=0.5 and std=0.5",
+  "model": "Custom EmbeddingNet trained from scratch on LFW"
+}
